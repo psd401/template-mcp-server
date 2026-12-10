@@ -11,7 +11,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://CHANGEME.psd401.net/mcp"
+      "url": "https://CHANGEME.example.net/mcp"
     }
   ]
 }
